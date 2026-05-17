@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Bajak Laut Fresh Seafood Muntilan — seafood segar di Muntilan. Buka Senin–Minggu 10.00–23.00. Lokasi: Jl. Pemuda No.17, Ngadiretno, Tamanagung, Muntilan, Magelang." />
+    <title>Bajak Laut Fresh Seafood Muntilan</title>
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div class="seaScene" aria-hidden="true">
+      <div class="seaScene__stars"></div>
+      <div class="seaScene__comets" aria-hidden="true"></div>
+      <div class="seaScene__moon"></div>
+
+      <div class="seaScene__ship"></div>
+      <div class="seaScene__ocean"></div>
+    </div>
+    <a class="skip" href="#kontak">Lewati ke kontak</a>
+
+    <header class="header">
+      <div class="container header__inner">
+        <div class="brand" aria-label="Bajak Laut Fresh Seafood Muntilan">
+          <div class="brand__mark" aria-hidden="true">🦀</div>
+          <div class="brand__text">
+            <div class="brand__name">Bajak Laut</div>
+            <div class="brand__tag">Fresh Seafood Muntilan</div>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Navigasi">
+          <a href="#menu">Menu</a>
+          <a href="#lokasi">Lokasi</a>
+          <a href="#jam">Jam</a>
+          <a href="./pesan.php">Menu Online</a>
+          <a href="#daftar">Daftar</a>
+          <a href="./login.php">Masuk</a>
+          <a class="btn btn--ghost" href="#kontak">Kontak</a>
+        </nav>
+
+        <button class="navToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="navMobile">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <div id="navMobile" class="navMobile" hidden>
+        <div class="container navMobile__inner">
+          <a href="#menu">Menu</a>
+          <a href="#lokasi">Lokasi</a>
+          <a href="#jam">Jam operasional</a>
+          <a href="#daftar">Daftar anggota</a>
+          <a href="./login.php">Masuk (Admin/Anggota)</a>
+          <a href="#kontak">Kontak</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Pembuka">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="pill">Seafood segar • Muntilan</p>
+            <h1>Bajak Laut <span class="accent">Fresh Seafood</span> Muntilan</h1>
+            <p class="lead">
+              Tempat makan seafood dengan rasa mantap dan suasana nyaman. Cocok untuk makan bareng keluarga, teman, atau sekadar “seafood time”.
+            </p>
+
+            <div class="infoRow" role="list">
+              <div class="infoCard" role="listitem">
+                <div class="infoCard__label">Alamat</div>
+                <div class="infoCard__value">
+                  Jl. Pemuda No.17, Ngadiretno, Tamanagung,<br />
+                  Kec. Muntilan, Kabupaten Magelang, Jawa Tengah
+                </div>
+              </div>
+              <div class="infoCard" role="listitem">
+                <div class="infoCard__label">Jam operasional</div>
+                <div class="infoCard__value">Senin–Minggu, 10.00–23.00</div>
+              </div>
+            </div>
+
+            <div class="cta">
+              <a class="btn btn--primary" href="#lokasi">Lihat lokasi</a>
+              <a class="btn btn--secondary" href="tel:087875632655" aria-label="Telepon 087875632655">Telepon</a>
+              <a class="btn btn--ghost" href="https://wa.me/6287875632655" target="_blank" rel="noreferrer">WhatsApp</a>
+              <a class="btn btn--primary" href="./pesan.php">Pesan Online</a>
+              <a class="btn btn--ghost" href="./register.php">Daftar Anggota</a>
+            </div>
+
+
+            <p class="subtle">
+              Bisa dicari lewat Plus Code: <strong>C7CG+HP Tamanagung, Kabupaten Magelang, Jawa Tengah</strong>
+            </p>
+          </div>
+
+          <div class="hero__visual" aria-hidden="true">
+            <div class="cardGlass">
+              <div class="cardGlass__top">
+                <div class="dots"><span></span><span></span><span></span></div>
+                <div class="cardGlass__title">Menu utama</div>
+              </div>
+              <div class="cardGlass__body">
+                <div class="menuPills">
+                  <span>Seafood</span>
+                  <span>Fresh</span>
+                  <span>Pedas</span>
+                  <span>Gurih</span>
+                </div>
+                <div class="kpiGrid">
+                  <div class="kpi">
+                    <div class="kpi__num">10.00</div>
+                    <div class="kpi__label">Buka</div>
+                  </div>
+                  <div class="kpi">
+                    <div class="kpi__num">23.00</div>
+                    <div class="kpi__label">Tutup</div>
+                  </div>
+                  <div class="kpi">
+                    <div class="kpi__num">7</div>
+                    <div class="kpi__label">Hari / minggu</div>
+                  </div>
+                </div>
+                <div class="wave"></div>
+              </div>
+            </div>
+            <div class="blob blob--a"></div>
+            <div class="blob blob--b"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="section">
+        <div class="container">
+          <div class="sectionHead">
+            <h2>Menu favorit</h2>
+            <p class="muted">Fokus utama kami: <strong>seafood</strong>. Pilih gaya rasa, pilih level pedas, lalu nikmati.</p>
+          </div>
+
+          <div class="grid3">
+            <article class="tile">
+              <h3>SEAFOOD</h3>
+              <p>Rekomendasi pilihan seafood segar.</p>
+              <ul class="list">
+                <li>kepiting 23K / 25K / 28K</li>
+                <li>ons lobster 70k</li>
+                <li>ons udang 30k</li>
+                <li>posi udang besar 50k</li>
+                <li>porsi kerang 30k</li>
+                <li>porsi cumi 30k</li>
+              </ul>
+            </article>
+
+            <article class="tile">
+              <h3>IKAN LAUT</h3>
+              <p>Pilihan ikan laut favorit.</p>
+              <ul class="list">
+                <li>kakap merah 18k / ons</li>
+                <li>kakap 16k / ons</li>
+                <li>kerapu 16k / ons</li>
+                <li>dorang 16k / ons</li>
+                <li>tenggiri 16k / ons</li>
+                <li>baronang 16k / ons</li>
+                <li>kwe 16k / ons</li>
+                <li>ekor kuning 16k / ons</li>
+                <li>bandeng 10k / ons</li>
+                <li>cakalang 10k / ons</li>
+                <li>fillet tuna 25k / ons</li>
+              </ul>
+            </article>
+
+            <article class="tile">
+              <h3>Catatan</h3>
+              <p>Harga dapat menyesuaikan stok.</p>
+              <ul class="list">
+                <li>Request bumbu: gurih/pedas</li>
+                <li>Menu bisa disesuaikan untuk kebutuhan rame-rame</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="note">
+            <div class="note__icon" aria-hidden="true">ℹ️</div>
+            <div class="note__text">
+              Untuk daftar menu dan harga terbaru, klik WhatsApp dan kami kirimkan katalog hari ini.
+            </div>
+            <div class="note__cta">
+              <a class="btn btn--primary btn--sm" href="https://wa.me/6287875632655?text=Halo%20Bajak%20Laut%20Fresh%20Seafood%20Muntilan,%20minta%20daftar%20menu%20dan%20harga%20terbaru%20ya." target="_blank" rel="noreferrer">Minta katalog</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="daftar" class="section">
+        <div class="container">
+          <div class="sectionHead">
+            <h2>Daftar anggota</h2>
+            <p class="muted">Mau dapat akses area anggota? Daftar cepat—cukup isi nama, username, dan password.</p>
+          </div>
+
+          <div class="note" style="align-items: stretch;">
+            <div class="note__icon" aria-hidden="true">🪪</div>
+            <div class="note__text">
+              Setelah daftar, kamu akan otomatis masuk ke halaman anggota.<br />
+              Sudah punya akun? Kamu bisa langsung masuk lewat tombol “Masuk”.
+            </div>
+            <div class="note__cta" style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a class="btn btn--primary btn--sm" href="./register.php">Daftar sekarang</a>
+              <a class="btn btn--ghost btn--sm" href="./login.php">Masuk</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="lokasi" class="section section--alt">
+        <div class="container">
+          <div class="sectionHead">
+            <h2>Lokasi</h2>
+            <p class="muted">
+              Alamat: <strong>Jl. Pemuda No.17, Ngadiretno, Tamanagung, Muntilan, Magelang</strong><br />
+              Plus Code: <strong>C7CG+HP Tamanagung, Kabupaten Magelang, Jawa Tengah</strong>
+            </p>
+          </div>
+
+          <div class="mapGrid">
+            <div class="mapCard">
+              <div class="mapCard__top">
+                <div>
+                  <div class="mapCard__title">Bajak Laut Fresh Seafood Muntilan</div>
+                  <div class="mapCard__sub">C7CG+HP • Tamanagung, Magelang</div>
+                </div>
+                <a class="btn btn--secondary btn--sm" href="https://www.google.com/maps/search/?api=1&query=C7CG%2BHP%20Tamanagung%2C%20Kabupaten%20Magelang%2C%20Jawa%20Tengah" target="_blank" rel="noreferrer">Buka Maps</a>
+              </div>
+
+              <div class="mapEmbed" role="group" aria-label="Peta Google">
+                <iframe
+                  title="Peta Bajak Laut Fresh Seafood Muntilan"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.google.com/maps?q=C7CG%2BHP%20Tamanagung%2C%20Kabupaten%20Magelang%2C%20Jawa%20Tengah&output=embed">
+                </iframe>
+              </div>
+            </div>
+
+            <div class="steps">
+              <div class="step">
+                <div class="step__num">1</div>
+                <div class="step__body">
+                  <div class="step__title">Cari lokasi</div>
+                  <div class="step__text">Ketuk tombol “Buka Maps” atau cari dengan Plus Code <strong>C7CG+HP</strong>.</div>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">2</div>
+                <div class="step__body">
+                  <div class="step__title">Datang sesuai jam</div>
+                  <div class="step__text">Kami buka <strong>Senin–Minggu</strong>, pukul <strong>10.00–23.00</strong>.</div>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">3</div>
+                <div class="step__body">
+                  <div class="step__title">Pesan di tempat</div>
+                  <div class="step__text">Pilih menu seafood favorit, request rasa dan level pedas.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="jam" class="section">
+        <div class="container">
+          <div class="sectionHead">
+            <h2>Jam operasional</h2>
+            <p class="muted">Buka setiap hari. Datang santai, pulang kenyang.</p>
+          </div>
+
+          <div class="hours">
+            <div class="hours__row">
+              <div class="hours__day">Senin</div>
+              <div class="hours__time">10.00–23.00</div>
+            </div>
+            <div class="hours__row">
+              <div class="hours__day">Selasa</div>
+              <div class="hours__time">10.00–23.00</div>
+            </div>
+            <div class="hours__row">
+              <div class="hours__day">Rabu</div>
+              <div class="hours__time">10.00–23.00</div>
+            </div>
+            <div class="hours__row">
+              <div class="hours__day">Kamis</div>
+              <div class="hours__time">10.00–23.00</div>
+            </div>
+            <div class="hours__row">
+              <div class="hours__day">Jumat</div>
+              <div class="hours__time">10.00–23.00</div>
+            </div>
+            <div class="hours__row">
+              <div class="hours__day">Sabtu</div>
+              <div class="hours__time">10.00–23.00</div>
+            </div>
+            <div class="hours__row">
+              <div class="hours__day">Minggu</div>
+              <div class="hours__time">10.00–23.00</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="kontak" class="section section--cta">
+        <div class="container">
+          <div class="ctaPanel">
+            <div>
+              <h2>Kontak & Reservasi</h2>
+              <p class="muted">
+                Mau tanya menu, cek ketersediaan, atau pesan untuk rame-rame? Hubungi kami.
+              </p>
+              <div class="contactGrid">
+                <div class="contactItem">
+                  <div class="contactItem__label">Telepon</div>
+                  <a class="contactItem__value" href="tel:087875632655">087875632655</a>
+                </div>
+                <div class="contactItem">
+                  <div class="contactItem__label">WhatsApp</div>
+                  <a class="contactItem__value" href="https://wa.me/6287875632655" target="_blank" rel="noreferrer">Chat sekarang</a>
+                </div>
+                <div class="contactItem">
+                  <div class="contactItem__label">Lokasi</div>
+                  <a class="contactItem__value" href="https://www.google.com/maps/search/?api=1&query=Jl.%20Pemuda%20No.17%2C%20Ngadiretno%2C%20Tamanagung%2C%20Kec.%20Muntilan%2C%20Kabupaten%20Magelang%2C%20Jawa%20Tengah" target="_blank" rel="noreferrer">Buka rute</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="ctaPanel__side" aria-label="Ringkasan">
+              <div class="summary">
+                <div class="summary__row">
+                  <div class="summary__k">Nama</div>
+                  <div class="summary__v">Bajak Laut Fresh Seafood Muntilan</div>
+                </div>
+                <div class="summary__row">
+                  <div class="summary__k">Alamat</div>
+                  <div class="summary__v">Jl. Pemuda No.17, Ngadiretno, Tamanagung</div>
+                </div>
+                <div class="summary__row">
+                  <div class="summary__k">Jam</div>
+                  <div class="summary__v">Senin–Minggu, 10.00–23.00</div>
+                </div>
+                <div class="summary__row">
+                  <div class="summary__k">Plus Code</div>
+                  <div class="summary__v">C7CG+HP</div>
+                </div>
+              </div>
+
+              <div class="ctaPanel__buttons">
+                <a class="btn btn--primary" href="https://wa.me/6287875632655?text=Halo%20Bajak%20Laut%20Fresh%20Seafood%20Muntilan,%20saya%20mau%20tanya%20menu%20dan%20reservasi." target="_blank" rel="noreferrer">Chat WhatsApp</a>
+                <a class="btn btn--secondary" href="tel:087875632655">Telepon sekarang</a>
+              </div>
+            </div>
+          </div>
+
+          <footer class="footer">
+            <div class="footer__left">
+              <div class="footer__brand">Bajak Laut Fresh Seafood Muntilan</div>
+              <div class="footer__muted">© <span id="year"></span> • Seafood segar di Muntilan</div>
+            </div>
+            <div class="footer__right">
+              <a href="#menu">Menu</a>
+              <a href="#lokasi">Lokasi</a>
+              <a href="#jam">Jam</a>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script src="./assets/main.js"></script>
+  </body>
+</html>
